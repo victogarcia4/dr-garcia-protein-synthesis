@@ -1,10 +1,10 @@
 # Protein Synthesis · December 14, 2026
 
-## Six-lesson navigation · December 14, 2026
+## Chapter 4 navigation · December 14, 2026
 
-[Production](https://dr-garcia-protein-synthesis.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-protein-synthesis) · [Release snapshot](https://6b2028cfc122148b95673891--dr-garcia-protein-synthesis.netlify.app/)
+[Production](https://dr-garcia-protein-synthesis.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-protein-synthesis)
 
-[Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) lists five lessons including [DNA Replication](https://dr-garcia-dna-replication.netlify.app/). [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/) belongs to Chapter 3. Each lesson header links to the other five lessons and the Chapter 4 home. The current page is marked.
+The [Chapter 4 Metabolism home](https://dr-garcia-chapter-4.netlify.app/) lists five lessons. Each lesson links to the other four and the chapter home. Keep navigation within Chapter 4.
 
 The instructor portrait is 30% smaller in both dimensions in the footer (4.9 rem) and closing credits (161 pixels at 1080p). The earlier master and web video are backed up locally under `production/cache/credit-update`. Audio and subtitle stream contents, frame counts and timing were checked against the originals. The current master and upload ZIP stay local. The repository contains the 720p web video and source.
 
@@ -21,7 +21,7 @@ The following records describe earlier versions. Use the file sizes, checksums a
 
 ## Chapter 4 update · December 14, 2026
 
-[Production](https://dr-garcia-protein-synthesis.netlify.app/) · [Verified deployment](https://6b202261b8a61fb296d6db6c--dr-garcia-protein-synthesis.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-protein-synthesis)
+[Production](https://dr-garcia-protein-synthesis.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-protein-synthesis)
 
 Share [Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) with students. The header now links to the chapter home and the other three lessons, including [DNA versus RNA](https://dr-garcia-dna-versus-rna.netlify.app/). The current lesson is marked. This release changes navigation only. The original animation and activities are unchanged.
 
