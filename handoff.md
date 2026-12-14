@@ -1,5 +1,15 @@
 # Protein Synthesis · December 14, 2026
 
+## Chapter 4 update · December 14, 2026
+
+[Production](https://dr-garcia-protein-synthesis.netlify.app/) · [Verified deployment](https://6b202261b8a61fb296d6db6c--dr-garcia-protein-synthesis.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-protein-synthesis)
+
+Share [Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) with students. The header now links to the chapter home and the other three lessons, including [DNA versus RNA](https://dr-garcia-dna-versus-rna.netlify.app/). The current lesson is marked. This release changes navigation only. The original animation and activities are unchanged.
+
+The Desktop folder is `Protein Synthesis`. The refreshed local archive is `protein-synthesis-netlify.zip`. The Netlify CLI published the app directory directly. Future Git pushes alone do not update this site. In Chrome, all four outgoing links and the four incoming routes worked by keyboard. Checked layouts at 320, 390, 768 and 1366 CSS pixels with default settings and with 200% text, expanded spacing and high contrast. Physical-device and assistive-technology review remain open.
+
+## Original production notes
+
 [Production](https://dr-garcia-protein-synthesis.netlify.app/) · [Netlify deployment](https://6b1fe84bbf50d35c2320a39c--dr-garcia-protein-synthesis.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-protein-synthesis)
 
 The project lives in the Protein Synthesis folder on the Desktop beside Metabolism and Fermentation. The production generator and the student app share this repository. The Netlify CLI published the app directory directly to the new site. Automatic deployment on Git push is not configured. The two earlier projects were left unchanged.
