@@ -1,5 +1,24 @@
 # Protein Synthesis · December 14, 2026
 
+## Six-lesson navigation · December 14, 2026
+
+[Production](https://dr-garcia-protein-synthesis.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-protein-synthesis) · [Release snapshot](https://6b2028cfc122148b95673891--dr-garcia-protein-synthesis.netlify.app/)
+
+[Chapter 4 Metabolism](https://dr-garcia-chapter-4.netlify.app/) lists five lessons including [DNA Replication](https://dr-garcia-dna-replication.netlify.app/). [Cell Cycle](https://dr-garcia-cell-cycle.netlify.app/) belongs to Chapter 3. Each lesson header links to the other five lessons and the Chapter 4 home. The current page is marked.
+
+The instructor portrait is 30% smaller in both dimensions in the footer (4.9 rem) and closing credits (161 pixels at 1080p). The earlier master and web video are backed up locally under `production/cache/credit-update`. Audio and subtitle stream contents, frame counts and timing were checked against the originals. The current master and upload ZIP stay local. The repository contains the 720p web video and source.
+
+| Current file | Bytes | SHA-256 |
+| --- | ---: | --- |
+| `Video/Protein Synthesis.mp4` | 179,515,060 | `e121e4f8d2d8f888e9272dee0a522773c07a8a0082e77b79d678c68e2d80bab4` |
+| `app/media/protein-synthesis.mp4` | 44,936,815 | `36940756f49c08939b58dd79d3031fd653197ef4b0379ce6d96b3be80b1a7c1e` |
+
+The `protein-synthesis-netlify.zip` archive was rebuilt and checked against the app files. Chrome checks covered link targets, keyboard focus, a 320 to 1366 pixel viewport range, 200% text, extra letter spacing and high contrast. Human review of the science, speech, captions, screen reader behavior and physical mobile devices remains open.
+
+## Previous releases
+
+The following records describe earlier versions. Use the file sizes, checksums and navigation above for this release.
+
 ## Chapter 4 update · December 14, 2026
 
 [Production](https://dr-garcia-protein-synthesis.netlify.app/) · [Verified deployment](https://6b202261b8a61fb296d6db6c--dr-garcia-protein-synthesis.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-protein-synthesis)
