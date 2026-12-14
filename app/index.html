@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Protein Synthesis · Dr. Garcia</title>
+    <meta
+      name="description"
+      content="Follow a gene from DNA to messenger RNA, translate a short message, and connect protein folding to oxygen storage in muscle."
+    />
+    <meta name="theme-color" content="#071425" />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="assets/lsc-brand.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      defer
+      src="assets/lsc-accessibility.js"
+      data-storage-key="protein-synthesis-a11y-v1"
+    ></script>
+    <script defer src="data.js"></script>
+    <script defer src="study.js"></script>
+  </head>
+  <body class="lsc-product">
+    <a class="lsc-skip" href="#journey">Skip to animation</a>
+    <header>
+      <div class="wrap row">
+        <img src="mark.svg" width="54" height="54" alt="" />
+        <div class="grow">
+          <p class="eyebrow">Chapter 04 &nbsp; / &nbsp; Cellular metabolism</p>
+          <h1>Protein Synthesis</h1>
+        </div>
+        <button id="script" class="plain" aria-haspopup="dialog">
+          Transcript
+        </button>
+        <button id="keys" class="plain" aria-haspopup="dialog">
+          Shortcuts
+        </button>
+        <button data-lsc-a11y-open hidden aria-haspopup="dialog">
+          Accessibility
+        </button>
+      </div>
+    </header>
+    <main class="wrap" id="journey" tabindex="-1">
+      <div class="layout">
+        <section class="viewer" aria-label="Narrated journey">
+          <video
+            id="film"
+            controls
+            playsinline
+            preload="metadata"
+            poster="media/cover.jpg"
+            aria-label="Protein Synthesis, narrated in English"
+            src="media/protein-synthesis.mp4"
+          >
+            <track
+              kind="captions"
+              srclang="en"
+              label="English"
+              src="media/English.vtt"
+            />
+          </video>
+          <div id="still" hidden>
+            <img alt="" /><audio
+              id="listen"
+              controls
+              preload="none"
+              src="media/protein-synthesis.mp4"
+              aria-label="Listen with chapter stills"
+            ></audio>
+          </div>
+          <div class="bar row">
+            <button id="watch" class="primary">Play journey</button>
+            <label
+              >Speed
+              <select id="rate" aria-label="Playback speed">
+                <option>0.5×</option>
+                <option>0.75×</option>
+                <option selected>1×</option>
+                <option>1.25×</option>
+                <option>1.5×</option>
+                <option>2×</option>
+              </select></label
+            >
+            <button id="cc" aria-pressed="false" aria-label="English captions">
+              CC
+            </button>
+            <button id="motion" class="plain" aria-pressed="false">
+              Still frames
+            </button>
+          </div>
+          <div class="live">
+            <p class="eyebrow" id="where">From gene to protein</p>
+            <p id="words">
+              How does a muscle cell make a protein that can hold oxygen?
+            </p>
+          </div>
+        </section>
+        <nav aria-label="Journey chapters" class="rail">
+          <div class="row">
+            <h2 class="grow">Chapters</h2>
+            <span class="duration">03:05</span>
+          </div>
+          <div id="chapters"></div>
+        </nav>
+      </div>
+      <noscript
+        ><p>
+          Use the video controls to play.
+          <a href="transcript.txt">Read the full transcript</a>. Interactive
+          activities require JavaScript.
+        </p></noscript
+      >
+      <section class="lab" aria-label="Study activities">
+        <div class="modes row">
+          <button aria-pressed="true" data-view="compare">
+            Codon walkthrough
+          </button>
+          <button aria-pressed="false" data-view="explore">
+            Explore structures
+          </button>
+          <button aria-pressed="false" data-view="case">What if…?</button>
+          <button aria-pressed="false" data-view="check">
+            Check understanding
+          </button>
+        </div>
+        <div id="compare">
+          <h2>Translate the message</h2>
+          <p>
+            Select a codon to trace its DNA template, match the tRNA anticodon
+            and see how much of the chain has formed.
+          </p>
+          <div
+            class="row"
+            id="codons"
+            role="group"
+            aria-label="mRNA codons in reading order"
+          ></div>
+          <div aria-live="polite" aria-atomic="true" id="decode">
+            <div id="triplets"></div>
+            <div>
+              <p class="eyebrow" id="position"></p>
+              <h3 id="product"></h3>
+              <p id="reason"></p>
+              <div id="peptide" aria-label="Amino acid chain" role="list"></div>
+            </div>
+          </div>
+          <div class="row">
+            <button id="prev">Previous codon</button
+            ><button class="primary" id="next">Next codon</button
+            ><button class="plain" id="replay">Review the scene</button>
+          </div>
+        </div>
+        <div id="explore" class="pane" hidden>
+          <div>
+            <h2>Molecular structures</h2>
+            <p class="muted">Select a structure to find it in the animation.</p>
+            <div id="structures" class="row"></div>
+            <div id="structureText" aria-live="polite"></div>
+          </div>
+          <div id="map">
+            <img id="anatomy" src="media/cover.jpg" alt="" />
+            <div id="pin" aria-hidden="true"></div>
+          </div>
+        </div>
+        <div id="case" class="pane" hidden>
+          <div>
+            <h2>Change one condition</h2>
+            <label for="condition">Choose a scenario</label>
+            <select id="condition">
+              <option>mRNA stays in the nucleus</option>
+              <option>The start codon is skipped</option>
+              <option>An early stop appears</option>
+            </select>
+            <p class="eyebrow">Starting point</p>
+            <p id="normal"></p>
+            <button class="review">Review the scene</button>
+          </div>
+          <div>
+            <h3 id="changed"></h3>
+            <p id="result" aria-live="polite"></p>
+            <audio
+              id="explain"
+              preload="none"
+              controls
+              aria-label="Condition explanation"
+            ></audio>
+            <p class="muted">Kokoro · af_heart · US English</p>
+          </div>
+        </div>
+        <div id="check" hidden>
+          <div class="row">
+            <h2 class="grow">Practice</h2>
+            <button id="reset">Start over</button>
+          </div>
+          <div id="practice"></div>
+          <p id="feedback" role="status"></p>
+          <div class="row">
+            <button class="primary" id="submit">Check answer</button
+            ><button id="revisit" hidden>Review the scene</button>
+          </div>
+        </div>
+      </section>
+      <details>
+        <summary>Transcription and translation at a glance</summary>
+        <p>
+          <strong>Transcription in the nucleus.</strong> RNA polymerase II reads
+          a DNA template from 3′ to 5′ and builds RNA from 5′ to 3′. For
+          example, 3′–TAC–5′ gives 5′–AUG–3′. Most human protein-coding
+          transcripts receive a 5′ cap and a 3′ poly(A) tail. Splicing joins
+          exons. Some processing begins during transcription.
+        </p>
+        <p>
+          <strong>Translation in the cytoplasm.</strong> The ribosome reads the
+          mature mRNA from 5′ to 3′. Transfer RNA (tRNA) pairs its anticodon
+          with a codon and brings the corresponding amino acid. Ribosomal RNA
+          (rRNA) helps form peptide bonds. In the standard genetic code, UAA,
+          UAG and UGA signal a stop. A release factor frees the chain.
+        </p>
+        <p>
+          <strong>Protein function.</strong> A chain can start folding as it
+          emerges from the ribosome. Some proteins need other partners or
+          chemical groups to work. Myoglobin uses iron in a heme group to bind
+          oxygen in muscle.
+        </p>
+      </details>
+      <details>
+        <summary>How to read the animation</summary>
+        <p>
+          The worksheet example treats the DNA as the template strand and shows
+          only a short coding region through the stop signal. The tRNA
+          anticodons show direct base pairing, written 3′ to 5′ under the mRNA.
+          Real tRNAs can also recognize more than one codon through wobble
+          pairing.
+        </p>
+        <p>
+          Gold marks the RNA message. The two ribosomal subunits are pulled
+          apart in the close-up to show the moving tRNAs. Each large colored
+          bead on the chain represents one amino acid. The myoglobin model is a
+          separate example, with oxygen shown in white. Sizes, timing, docking,
+          and the nuclear pore are simplified for teaching.
+        </p>
+        <p>
+          Structural models use RCSB Protein Data Bank coordinates for
+          <a href="https://www.rcsb.org/structure/5FLM"
+            >mammalian RNA polymerase II</a
+          >, the
+          <a href="https://www.rcsb.org/structure/4UG0">human ribosome</a>,
+          <a href="https://www.rcsb.org/structure/1EHZ">yeast tRNA</a> as a
+          general shape model and
+          <a href="https://www.rcsb.org/structure/1MBN">sperm whale myoglobin</a
+          >.
+        </p>
+      </details>
+      <details>
+        <summary>Sources and downloadable materials</summary>
+        <p>
+          Course outline, Chapter 4, section 4.5, including the protein
+          synthesis worksheet. The lesson follows a nuclear gene in a human
+          cell.
+        </p>
+        <ul>
+          <li>
+            Alberts et al.,
+            <a href="https://www.ncbi.nlm.nih.gov/books/NBK26887/"
+              >From DNA to RNA</a
+            >
+            and
+            <a href="https://www.ncbi.nlm.nih.gov/books/NBK26829/"
+              >From RNA to Protein</a
+            >
+          </li>
+          <li>
+            NCBI,
+            <a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi"
+              >The Genetic Codes, standard code</a
+            >
+          </li>
+          <li>
+            StatPearls,
+            <a href="https://www.ncbi.nlm.nih.gov/books/NBK470441/"
+              >Serum Myoglobin</a
+            >
+          </li>
+        </ul>
+        <p>Narrated with Kokoro’s af_heart voice in US English.</p>
+        <div class="row">
+          <a download href="media/protein-synthesis.mp4">Download MP4 (720p)</a
+          ><a download href="media/English.vtt">English captions</a
+          ><a href="transcript.txt">Descriptive transcript</a>
+        </div>
+      </details>
+      <nav class="row related" aria-label="Related Chapter 4 lessons">
+        <strong>More from Chapter 4</strong
+        ><a href="https://dr-garcia-cellular-respiration.netlify.app/"
+          >Cellular Respiration</a
+        ><a href="https://dr-garcia-fermentation.netlify.app/">Fermentation</a>
+      </nav>
+    </main>
+    <footer class="lsc-credit-band">
+      <div class="wrap lsc-credit-row">
+        <div class="lsc-logo-space">
+          <img
+            src="assets/lsc-north-harris.png"
+            class="lsc-logo"
+            alt="Lone Star College-North Harris"
+          />
+        </div>
+        <img
+          class="lsc-author-photo"
+          src="assets/author-victor-garcia.png"
+          alt=""
+        />
+        <div class="lsc-credit-text">
+          <p>Created by</p>
+          <p class="lsc-credit-name">Dr. Victor Garcia Martinez, MSN-FNP, RN</p>
+          <p>Associate Professor</p>
+          <p>Lone Star College-North Harris</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <details>
+          <summary>Accessibility &amp; ADA support</summary>
+          <p>
+            This teaching resource is designed to support equitable access, with
+            WCAG 2.2 Level AA as its accessibility target. The Accessibility
+            controls let you adjust text size, spacing, contrast, link emphasis
+            and motion. You can also use your browser's zoom and assistive
+            technology.
+          </p>
+          <p>
+            If you encounter a barrier or need an alternative format, notify
+            your instructor and identify the affected page or activity. For
+            formal accommodations under the ADA or Section 504, contact
+            <a
+              href="https://www.lonestar.edu/accessibility-services-resources.htm"
+              >Lone Star College Accessibility Services and Resources</a
+            >. Accessibility preferences do not replace approved academic
+            accommodations.
+          </p>
+        </details>
+      </div>
+    </footer>
+    <dialog id="modal" aria-labelledby="dialogtitle">
+      <div class="row">
+        <h2 id="dialogtitle" class="grow"></h2>
+        <button id="close" autofocus>Close</button>
+      </div>
+      <div id="inside"></div>
+    </dialog>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+PROTEIN SYNTHESIS
+Descriptive transcript • 03:05
+
+00:00  Protein synthesis
+Visual description — Two twisting DNA strands frame the title. The lesson follows information from DNA to RNA to a chain of amino acids.
+
+How does a muscle cell make a protein that can hold oxygen? The instructions are stored in DNA, inside the nucleus. Follow the message from a gene to a ribosome, where the cell builds a chain of amino acids.
+
+00:14  Transcription
+Visual description — The helix opens around a violet polymerase. A gold RNA strand grows from it. Template DNA 3′–TAC–5′ corresponds to RNA 5′–AUG–3′.
+
+Look closely at the double helix. A short stretch of DNA opens. An enzyme called RNA polymerase uses one strand as a template. It links RNA nucleotides together, building a complementary strand in the five prime to three prime direction. In RNA, uracil takes the place of thymine. So the DNA template letters T, A, C give us A, U, G.
+
+00:40  Preparing the message
+Visual description — A cap and tail appear. A violet intron moves away and the two gold exons join. The message passes through a pore from nucleus to cytoplasm.
+
+The first RNA copy needs some editing. In a typical human cell, a cap protects one end, and a tail of adenines protects the other. During splicing, the cell removes segments called introns and joins the remaining exons. The mature messenger RNA passes through a nuclear pore. The DNA stays behind.
+
+01:02  Finding the start
+Visual description — The small subunit and initiator tRNA reach AUG. The large subunit joins. From 5′ to 3′, the message reads AUG, AAC, GUU, AGC, UAA.
+
+In the cytoplasm, the small ribosomal subunit scans the message with an initiator transfer RNA. A group of three letters on the message is a codon. At the start codon, A, U, G, the initiator brings the first amino acid, methionine. The large subunit joins. The start position sets the reading frame for all the codons that follow.
+
+01:26  Matching the codon
+Visual description — An asparagine-bearing tRNA docks above the second codon. Its anticodon 3′–UUG–5′ pairs with 5′–AAC–3′.
+
+Try a short example. After the start codon, the next three letters are A, A, C. A transfer RNA carries an amino acid at one end and has a three-base anticodon at the other. The anticodon pairs with the codon in the opposite direction. Here, U pairs with A, and G pairs with C. This transfer RNA delivers asparagine, the second amino acid in our example.
+
+01:52  Growing the chain
+Visual description — Successive tRNAs bring amino acids as the ribosome advances. The chain grows in order from methionine to asparagine, valine and serine.
+
+Inside the large subunit, ribosomal RNA helps form a peptide bond. The first amino acid joins the second. The growing chain is now attached to the second transfer RNA. The ribosome advances one codon along the message. The empty transfer RNA leaves. The next two codons add valine and then serine. Count the four amino acids in the chain.
+
+02:17  Reading the stop signal
+Visual description — A release factor occupies the site over UAA. The four beads move away together and the ribosomal subunits separate.
+
+Now the ribosome reaches U, A, A. Does that mean a fifth amino acid? This is a stop codon. A release factor binds in place of a transfer RNA. The completed chain separates from the last transfer RNA. The ribosomal subunits come apart and can be used again.
+
+02:36  From shape to function
+Visual description — The short example leaves the screen. A separate, folded myoglobin model rotates. Two white spheres represent one oxygen molecule binding to iron in the heme pocket.
+
+Our four amino acids illustrate the code. Real proteins are usually much longer. Consider a different example, myoglobin, a protein found in muscle. Its amino acid sequence helps it fold into a shape with a pocket for a group called heme. Iron in the heme binds oxygen. That is how a sequence of DNA letters helps muscle store oxygen.
+
+03:01  Credits
+Created by Dr. Victor Garcia Martinez, MSN-FNP, RN
+Associate Professor
+Lone Star College-North Harris
+US English narration by Kokoro, af_heart. Structural models from RCSB PDB.
