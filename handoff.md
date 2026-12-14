@@ -1,0 +1,48 @@
+# Protein Synthesis · December 14, 2026
+
+[Production](https://dr-garcia-protein-synthesis.netlify.app/) · [Netlify deployment](https://6b1fe84bbf50d35c2320a39c--dr-garcia-protein-synthesis.netlify.app/) · [GitHub](https://github.com/victogarcia4/dr-garcia-protein-synthesis)
+
+The project lives in the Protein Synthesis folder on the Desktop beside Metabolism and Fermentation. The production generator and the student app share this repository. The Netlify CLI published the app directory directly to the new site. Automatic deployment on Git push is not configured. The two earlier projects were left unchanged.
+
+## Deliverables
+
+- Local master in `Video/Protein Synthesis.mp4` with sidecar English captions and descriptive transcript. It contains 4,428 frames at 24 fps, 1920 × 1080 H.264, mono AAC, English selectable subtitles, eight lessons and credits. Duration is approximately 3 minutes 5 seconds. Preserve this 179,550,640-byte master separately.
+- Browser video in `app/media/protein-synthesis.mp4` at 1280 × 720 with fast start, 44,953,722 bytes. The published app includes captions, stills, three scenario recordings, the transcript and all assets. Local upload archive `protein-synthesis-netlify.zip` contains the site and Netlify headers at the root.
+- Git includes the browser copy, player, lesson activities, generator and notes. The master, ZIP, raw structures, model weights, cache and original course materials stay outside Git.
+
+## Instructional choices and sources
+
+The lesson uses the Chapter 4 outline §4.5, particularly the worksheet in part J. It interprets the supplied strand as template DNA running 3′ to 5′. The walkthrough displays fully complementary anticodons in the opposite direction to the mRNA. It omits untranslated regions and notes wobble pairing separately. The four-residue product illustrates reading order. A separate myoglobin model illustrates function in muscle.
+
+The teaching sequence draws on Alberts et al., [From DNA to RNA](https://www.ncbi.nlm.nih.gov/books/NBK26887/) and [From RNA to Protein](https://www.ncbi.nlm.nih.gov/books/NBK26829/), the NCBI [standard genetic code](https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi) and [Serum Myoglobin](https://www.ncbi.nlm.nih.gov/books/NBK470441/).
+
+The renderer adapts the earlier [Fermentation production code](https://github.com/victogarcia4/dr-garcia-fermentation/tree/5234f51ff9bd933f6ad052fca347319356ea5715/production) and shared [Cellular Respiration optics](https://github.com/victogarcia4/dr-garcia-cellular-respiration/blob/93278d261af8ba72997c9121c1444a0854845f5a/production/optics.py). The new scenes combine procedural geometry with simplified coordinate models from RCSB PDB [5FLM](https://www.rcsb.org/structure/5FLM), [4UG0](https://www.rcsb.org/structure/4UG0), [1EHZ](https://www.rcsb.org/structure/1EHZ) and [1MBN](https://www.rcsb.org/structure/1MBN). The yeast tRNA illustrates overall shape across different carriers. Oxygen motion is illustrative. Subunit separation, positions, timing, base markers and scale are schematic. The voice is synthetic US English Kokoro v1 af_heart at speed 1.02. The campus logo and portrait come from the supplied teaching assets.
+
+## Preview and rebuild
+
+Serve the static app with `python production/preview.py` at [localhost](http://127.0.0.1:4492/). Rebuilding on Windows uses Python 3.12, the packages in production/requirements.txt, Segoe UI fonts and OpenGL 3.3. Set KOKORO_DIR to the folder containing kokoro-v1.0.onnx and voices-v1.0.bin. The first render downloads the four structures. Back up any earlier exports before rebuilding.
+
+~~~powershell
+python -X utf8 production/voice.py
+python -X utf8 production/movie.py
+python -X utf8 production/movie.py render
+python -X utf8 production/package.py
+python -X utf8 production/archive.py
+~~~
+
+The second command generates previews. Recheck the cues, scene links, frame selections, both transcripts, and duration after script changes. Start with a fresh audio cache when changing voice settings.
+
+## Verification
+
+- Both videos decoded to the end with FFmpeg. Reviewed sample frames, sampled narration and checked that 48 ordered WebVTT cues match the script and fit the timeline.
+- Chrome via Playwright passed local and live playback, rate changes, captions, eight chapter seeks, transcript navigation, still listening, all five codons, the Met–Asn–Val–Ser chain, eight structure selections, three scenario recordings, practice with feedback and reset, keyboard shortcut disabling, Alt+A, persistent settings, reset and reduced motion. Direct file playback and the 31-cue fallback passed.
+- Document width checks passed at 320, 390, 768, 1024 and 1440 CSS pixels, including 200% text with expanded spacing and high contrast. The final local and live HTTP browser runs reported no page exceptions or HTTP errors.
+- Verified the ZIP and all 23 live files byte for byte. A whole-file verification transfer ended early, so the MP4 was checked in 43 ranges. Netlify served HTTP 206 and text/vtt as expected.
+- Faculty content review, full human narration and caption review, assistive technology, physical devices and other browsers remain open. WCAG 2.2 AA is a design target.
+
+### SHA-256
+
+~~~text
+6392604D37CD9E957C28CFC8C131FBC20A629E076D4B3F7E4CBA3857F05C98F8  Video/Protein Synthesis.mp4
+4DEF2A4BCFC0B256046320E2FD8F3AC2D6C358A9480FEF0209AB26462CF45A32  app/media/protein-synthesis.mp4
+~~~
