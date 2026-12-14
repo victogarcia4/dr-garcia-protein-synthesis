@@ -31,9 +31,47 @@ html.lsc-high-contrast body.lsc-product {
   flex: 1 1 auto;
 }
 header {
-  padding-block: 1.4rem;
+  padding-top: 1.4rem;
   border-bottom: 1px solid var(--line);
   margin-bottom: 1.6rem;
+}
+.lesson-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.4rem;
+  margin-top: 0.85rem;
+  font-weight: 700;
+}
+.lesson-nav > * {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.45rem 0.3rem;
+  border-bottom: 3px solid transparent;
+}
+.lesson-nav [aria-current="page"] {
+  border-bottom-color: var(--accent);
+}
+.lesson-nav a:hover {
+  text-decoration-thickness: 0.16em;
+  color: var(--lsc-ink);
+}
+@media (max-width: 42rem) {
+  .lesson-nav {
+    display: grid;
+    grid-template-columns: 1fr 1.12fr 1fr;
+    column-gap: 0.25rem;
+    font-size: 0.875rem;
+  }
+  .lesson-nav > * {
+    justify-content: center;
+    text-align: center;
+    padding-inline: 0;
+  }
+  html[style*="--lsc-text-scale: 1."] .lesson-nav,
+  html[style*="--lsc-text-scale: 2"] .lesson-nav {
+    grid-template-columns: 1fr;
+  }
 }
 .lsc-product h1,
 .lsc-product h2,
@@ -359,7 +397,7 @@ body.lsc-product .lsc-a11y-launcher {
     font-size: 1.52rem;
   }
   header {
-    padding-block: 0.75rem;
+    padding-top: 0.75rem;
     margin-bottom: 1rem;
   }
 }
@@ -433,10 +471,6 @@ html[style*="--lsc-text-scale: 2"] .pane {
 #compare button:disabled {
   opacity: 0.65;
   cursor: default;
-}
-.related {
-  padding-block: 1.55rem;
-  gap: 1rem;
 }
 @media (max-width: 54rem) {
   #decode {
